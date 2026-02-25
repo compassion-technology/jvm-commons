@@ -59,7 +59,7 @@
 		<dependency>
 		    <groupId>com.mchange</groupId>
 		    <artifactId>c3p0</artifactId>
-		    <version>0.10.1</version>
+		    <version>0.12.0</version>
 		</dependency>
 
 		<!-- Lightweight databases (H2 used for in-memory DB, SQLite very fast file based DB) -->
